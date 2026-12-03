@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240053
+# Name:Ishwarya S
+# Date:3-12-26
 # AIM:
 To develop the Online Examination System using Star UML.
 
